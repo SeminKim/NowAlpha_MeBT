@@ -1,6 +1,6 @@
 #!/bin/bash
 
-python train_transformer.py \
+python  train_transformer.py \
         --base $1 \
         --default_root_dir $2 \
         --gpus $3 \

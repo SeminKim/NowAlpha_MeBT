@@ -1,4 +1,4 @@
-# NOTE: Use limit_val_batches = 0.01
+# NOTE: Use limit_val_batches = 0.01 
 model:
     target: tats.COMMIT_transformer.Net2NetTransformerVToken
     params:

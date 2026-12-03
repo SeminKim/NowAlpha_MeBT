@@ -1,3 +1,4 @@
+import os
 from PIL import Image
 from tats.utils import f1_csi_from_conf_mat, batch_satellite_evaluate
 from multiprocessing import Pool
@@ -17,7 +18,6 @@ import importlib
 from omegaconf import OmegaConf
 from taming.data.utils import channel_to_spatial as c2s
 from tats.data import SatelliteDataset4VQGAN_infer, normalize_dBZ
-import os
 import argparse
 import pytorch_lightning as pl
 from glob import glob

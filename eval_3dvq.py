@@ -1,5 +1,3 @@
-# Copyright (c) Meta Platforms, Inc. All Rights Reserved
-
 import os
 import argparse
 import pytorch_lightning as pl

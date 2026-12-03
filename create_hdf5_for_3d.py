@@ -1,11 +1,10 @@
+import h5py
 import importlib
 import numpy as np
 import torch
 from taming.data.hsr import HSRDebug
 from torch.utils.data import DataLoader
 from tqdm import tqdm
-
-import h5py
 
 
 def get_obj_from_str(string, reload=False):

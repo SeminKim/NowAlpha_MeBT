@@ -1,5 +1,5 @@
-import importlib
 import torch
+import importlib
 from torch.autograd import Variable
 from math import exp
 

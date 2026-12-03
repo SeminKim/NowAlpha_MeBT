@@ -1,5 +1,7 @@
 import os
 import argparse
+
+import torch
 import pytorch_lightning as pl
 from pytorch_lightning.callbacks import ModelCheckpoint
 from pytorch_lightning.loggers import WandbLogger
@@ -7,7 +9,6 @@ from tats import VideoData
 from utils import get_obj_from_str
 from omegaconf import OmegaConf
 
-import torch
 torch.backends.cuda.matmul.allow_tf32 = True
 torch.backends.cudnn.allow_tf32 = True
 torch.backends.cudnn.benchmark = False
